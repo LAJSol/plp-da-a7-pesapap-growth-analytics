@@ -1,0 +1,7 @@
+# Database and generated data (regenerate with generate_data.py)
+*.db
+*.csv
+
+# Notebook checkpoints and Python cache
+.ipynb_checkpoints/
+__pycache__/
